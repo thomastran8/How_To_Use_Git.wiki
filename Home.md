@@ -2,6 +2,12 @@
 1. Download git from https://git-scm.com/
 1. Install git on computer using default settings
 
+## Step 2 - Personalize your Git
+These configurations are important to let other people know who you are when pushing commits
+
+1. `git config --global user.name "First Last"`
+1. `git config --global user.email my_email@example.com`
+
 ## Step 2 - Clone our repository to your computer
 1. Go to our repository and click the "clone or download" green button
 1. Copy the URL
