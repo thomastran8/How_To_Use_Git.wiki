@@ -2,7 +2,7 @@
 1. Download git from https://git-scm.com/
 1. Install git on computer using default settings
 
-## Step 2 - Personalize your Git
+## Step 2 - Personalize your git
 These configurations are important to let other people know who you are when pushing commits
 
 1. `git config --global user.name "First Last"`
