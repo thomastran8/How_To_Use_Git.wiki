@@ -31,7 +31,6 @@ Now that you have finished making your changes to the project, its time to uploa
 1. Type and enter: `git status` This will show you the items you are preparing to commit
 1. Type and enter: `git commit -m "MESSAGE_RELEVANT_TO_CHANGES"` When writing a message, specify what you added, changed, or deleted. You can also omit the quotation marks to go into VIM but keep the message all in one line. This commit command saves the changes locally into your computer
 1. Type and enter: `git push origin branch_name` This command saves the changes to the online repository where everyone can view. If you are wondering the meaning of origin, it is the remote repository url. This means you are pushing to the branch of the remote repository. Use `git remote -v` to see which remote repository you are using
-1. Enter username and password
 1. Type and enter: `git status` once more to check if everything is ok
 
 After your first push from your branch, everyone is able to see your branch and your commits from the repository online. Other members can also help contribute to that branch.
@@ -44,6 +43,7 @@ Now that you have published your branch to the remote repository, your team memb
 1. Fetch and merge the latest changes from branch_name: `git pull origin branch_name`
 1. Fetch and merge the latest changes from master to your branch: `git pull origin master`
 1. Fix any conflicts
+1. Push the updated branch: `git push origin branch_name`
 
 A way to get a notification if someone pushed to your branch is through email. This email notification can only be activated by the **owner** of the repository. Otherwise, you would have to check using `git status` consistently.
 
@@ -54,7 +54,8 @@ At this point the branch you are working on is stable (meaning no bugs), procede
 1. Fetch and merge the latest changes from master: `git pull origin master`
 1. Fetch and merge your stable branch with the master branch: `git pull origin branch_name`
 1. Fix any conflicts (if any exists, it should have been resolved from step 6 fetching and merging)
-1. Once master branch is stable, delete the branch: `git branch -d branch_name`
+1. Push the finalized master branch: `git push origin master`
+1. Once master branch is stable, delete the developmental branch: `git branch -d branch_name`
 
 ## Other helpful stuff
 * If you accidentally added something you didn't want to add, use `git reset`
