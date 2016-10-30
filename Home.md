@@ -8,7 +8,7 @@ These configurations are important to let other people know who you are when pus
 1. `git config --global user.name "First Last"`
 1. `git config --global user.email my_email@example.com`
 
-## Step 2 - Clone our repository to your computer
+## Step 3 - Clone our repository to your computer
 1. Go to our repository and click the "clone or download" green button
 1. Copy the URL
 1. Right-click desired location on your computer
@@ -16,7 +16,7 @@ These configurations are important to let other people know who you are when pus
 1. Type and enter: `git clone URL_HERE`
 1. Type and enter: `cd DIRECTORY_NAME` This will move you into the directory of our project, alternatively, you can just right-click inside the directory of our project and "Git Bash Here". You should be in the master branch of the repository by now indicated by the "master" keyword in parentheses.
 
-## Step 3 - Make a branch
+## Step 4 - Make a branch
 Every time you want to work on something, create a branch for it. This will help isolate work and prevent conflicts with other people when merging back to the master branch. Keep the branch name specific and not too general. We want to avoid conflicts.
 
 1. Type and enter: `git branch branch_name` Please keep branch name lowercase with underscores
@@ -24,7 +24,7 @@ Every time you want to work on something, create a branch for it. This will help
 
 From this point make changes to the project while you are inside this branch. Remember not to edit anything else besides what the branch specifies. If you need to edit something unrelated to your branch, please create another branch and edit that one. Even if it is a small edit create another branch specific to that edit.
 
-## Step 4 - Add, commit, and push to branch
+## Step 5 - Add, commit, and push to branch
 Now that you have finished making your changes to the project, its time to upload your changes to the branch where everyone see online.
 
 1. Type and enter: `git add .` This will add all changes within the directory. Alternatively, `git add -A`
@@ -35,7 +35,7 @@ Now that you have finished making your changes to the project, its time to uploa
 
 After your first push from your branch, everyone is able to see your branch and your commits from the repository online. Other members can also help contribute to that branch.
 
-## Step 5 - Updating your branch
+## Step 6 - Updating your branch
 Now that you have published your branch to the remote repository, your team members may push to the branch. Normally we have one person working on one branch at a time but another member may choose to contribute to the branch. Now if a person pushes to the branch that means you are working on an older version of the branch. You must update your branch to the latest one.
 
 1. Change branch location to branch_name: `git checkout branch_name`
@@ -44,7 +44,7 @@ Now that you have published your branch to the remote repository, your team memb
 
 A way to get a notification if someone pushed to your branch is through email. This email notification can only be activated by the **owner** of the repository. Otherwise, you would have to check using `git status` consistently.
 
-## Step 6 - Merge branch with master branch
+## Step 7 - Merge branch with master branch
 At this point the branch you are working on is stable (meaning no bugs), procede to merge it with the master branch
 
 1. Change branch location to master: `git checkout master`
@@ -53,7 +53,7 @@ At this point the branch you are working on is stable (meaning no bugs), procede
 1. Fix any conflicts
 1. Once master branch is stable, delete the branch: `git branch -d branch_name`
 
-## Step 7 - Updating master branch
+## Step 8 - Updating master branch
 While working on this project other members may have merged their stable branches with the master branch.
 
 1. Change branch location to master: `git checkout master`
