@@ -1,5 +1,5 @@
 ## Step 1 - Install git
-1. Download and install git from https://git-scm.com/
+1. Download git from https://git-scm.com/
 1. Install git on computer using default settings
 
 ## Step 2 - Clone our repository to your computer
