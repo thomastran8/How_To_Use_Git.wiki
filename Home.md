@@ -31,6 +31,7 @@ Now that you have finished making your changes to the project, its time to uploa
 1. Type and enter: `git status` This will show you the items you are preparing to commit
 1. Type and enter: `git commit -m "MESSAGE_RELEVANT_TO_CHANGES"` When writing a message, specify what you added, changed, or deleted. You can also omit the quotation marks to go into VIM but keep the message all in one line. This commit command saves the changes locally into your computer
 1. Type and enter: `git push origin branch_name` This command saves the changes to the online repository where everyone can view. If you are wondering the meaning of origin, it is the remote repository url. This means you are pushing to the branch of the remote repository. Use `git remote -v` to see which remote repository you are using
+1. Enter username and password
 1. Type and enter: `git status` once more to check if everything is ok
 
 After your first push from your branch, everyone is able to see your branch and your commits from the repository online. Other members can also help contribute to that branch.
